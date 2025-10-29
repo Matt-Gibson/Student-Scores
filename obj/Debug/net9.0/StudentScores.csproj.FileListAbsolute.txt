@@ -1,0 +1,14 @@
+/Users/matthewgibson/Projects/CsharpProjects/StudentScores/bin/Debug/net9.0/StudentScores
+/Users/matthewgibson/Projects/CsharpProjects/StudentScores/bin/Debug/net9.0/StudentScores.deps.json
+/Users/matthewgibson/Projects/CsharpProjects/StudentScores/bin/Debug/net9.0/StudentScores.runtimeconfig.json
+/Users/matthewgibson/Projects/CsharpProjects/StudentScores/bin/Debug/net9.0/StudentScores.dll
+/Users/matthewgibson/Projects/CsharpProjects/StudentScores/bin/Debug/net9.0/StudentScores.pdb
+/Users/matthewgibson/Projects/CsharpProjects/StudentScores/obj/Debug/net9.0/StudentScores.GeneratedMSBuildEditorConfig.editorconfig
+/Users/matthewgibson/Projects/CsharpProjects/StudentScores/obj/Debug/net9.0/StudentScores.AssemblyInfoInputs.cache
+/Users/matthewgibson/Projects/CsharpProjects/StudentScores/obj/Debug/net9.0/StudentScores.AssemblyInfo.cs
+/Users/matthewgibson/Projects/CsharpProjects/StudentScores/obj/Debug/net9.0/StudentScores.csproj.CoreCompileInputs.cache
+/Users/matthewgibson/Projects/CsharpProjects/StudentScores/obj/Debug/net9.0/StudentScores.dll
+/Users/matthewgibson/Projects/CsharpProjects/StudentScores/obj/Debug/net9.0/refint/StudentScores.dll
+/Users/matthewgibson/Projects/CsharpProjects/StudentScores/obj/Debug/net9.0/StudentScores.pdb
+/Users/matthewgibson/Projects/CsharpProjects/StudentScores/obj/Debug/net9.0/StudentScores.genruntimeconfig.cache
+/Users/matthewgibson/Projects/CsharpProjects/StudentScores/obj/Debug/net9.0/ref/StudentScores.dll
